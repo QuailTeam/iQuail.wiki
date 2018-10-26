@@ -1,0 +1,18 @@
+# Macos installation
+
+
+``` bash
+brew install python3 python3-tk python3-pip
+python3 -m pip install iquail
+```
+ 
+
+To check if the installation was successfull :
+
+```bash
+python3
+>>>import quail
+>>>
+```
+
+If your output is different, it seems that the installation may failed.
