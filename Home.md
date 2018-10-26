@@ -25,7 +25,7 @@ Quail currently supports the following features :
 
 
 # Installation & Getting started
-Please see [LINK] for installation instructions and the getting started
+Please see [the getting started](https://github.com/QuailTeam/Quail/wiki/getting_started) for installation instructions and the getting started
 
 # Contact & Support
 If you find quail interesting and if you would like to use quail for your project, feel free to contact us by email: quail_2020@labeip.epitech.eu or by creating a github issue we will be happy to help you and make quail meet your needs.
