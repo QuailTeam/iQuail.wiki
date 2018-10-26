@@ -1,9 +1,9 @@
 # Installation & Getting started
 please select the following instructions matching your OS :
 
-- Linux [LINK]
-- Mac os [LINK]
-- Windows [LINK]
+- [Linux](https://github.com/QuailTeam/Quail/wiki/linux_install)
+- [Mac os](https://github.com/QuailTeam/Quail/wiki/macos_install)
+- [Windows](https://github.com/QuailTeam/Quail/wiki/windows_install)
 
 ##### /!\ Notice
 
