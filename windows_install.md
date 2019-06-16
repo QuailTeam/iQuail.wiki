@@ -14,7 +14,7 @@ To check if the installation was successfull :
 
 ```bash
 python3
->>>import quail
+>>>import iquail
 >>>
 ```
 
