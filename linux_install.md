@@ -21,7 +21,7 @@ sudo pacman -S python3 python3-tk python3-pip
 python3 -m pip install iquail
 ```
 
-To check if the installation was successfull :
+To check if the installation was successful :
 
 ```bash
 python3
