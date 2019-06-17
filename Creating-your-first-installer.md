@@ -36,7 +36,7 @@ There is two controllers by default: `ControllerConsole` for console installatio
 
 Download examples [here](https://github.com/QuailTeam/iQuail/tree/master/examples)
 
-Lets build an example script on windows:
+Lets build an example installer on windows:
 ```
 > cd Documents\GitHub\iQuail\examples
 > test_packed_gui.py --iquail_build
