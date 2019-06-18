@@ -1,5 +1,5 @@
-# What is Quail ?
-Quail is an easy to use cross-platform installer and updater.
+# What is iQuail ?
+iQuail is an easy to use cross-platform installer and updater.
 Our goal is to make deploying and updating desktop applications as simple as possible.
 Today you can deploy a simple solution in few lines of configuration.
 
