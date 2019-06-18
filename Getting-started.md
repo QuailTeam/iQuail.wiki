@@ -9,4 +9,4 @@ please select the following instructions matching your OS :
 
 Currently everything is subject to change, this is the main reason why the documentation is still a work in progress.
 
-You can begin learning by [here](https://github.com/QuailTeam/iQuail/wiki/Creating-your-first-installer)
+You can begin learning [here](https://github.com/QuailTeam/iQuail/wiki/Creating-your-first-installer)
